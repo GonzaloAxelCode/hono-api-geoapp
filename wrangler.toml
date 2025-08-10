@@ -1,0 +1,9 @@
+name = "apiexample"
+main = "src/index.js"
+workers_dev = true
+compatibility_date = "2024-08-16"
+
+[[d1_databases]]
+binding = "DB"
+database_id = "a7890f74-021c-419c-b45f-cc15b1f745a0"
+database_name = "tripdb"
